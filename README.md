@@ -1,8 +1,8 @@
 
 <p align="center">
-  <img src="src/assets/nova-splash.jpg" alt="Nova logo" width="96" height="96" style="border-radius:50%; object-fit:cover;">
+  <img src="src/assets/icon.png" alt="Nova logo" width="96" height="96" style="border-radius:50%; object-fit:cover;">
 </p>
-
+<h4 align="center">Nova. Your ideas. Organized locally</h4>
 <p align="center">
   <strong>A local-first knowledge and creative workspace for notes, documents, collections, and visual thinking.</strong>
 </p>

@@ -24,9 +24,6 @@ pub enum AppError {
 
     #[error("Item not found: {0}")]
     NotFound(String),
-
-    #[error("Invalid input: {0}")]
-    Validation(String),
 }
 
 impl Serialize for AppError {
