@@ -48,7 +48,16 @@ Data is stored locally in a SQLite database, while document and whiteboard conte
 
 ## Screenshots
 
-Screenshots are not included in the initial release. Community contributions of UI previews are welcome after the interface reaches a stable point.
+<table>
+  <tr>
+    <td><img src="src/assets/screen1.png" alt="Nova dashboard" width="360"></td>
+    <td><img src="src/assets/screen2.png" alt="Nova document editor" width="360"></td>
+  </tr>
+  <tr>
+    <td><img src="src/assets/screen3.png" alt="Nova Markdown editor and preview" width="360"></td>
+    <td><img src="src/assets/screen4.png" alt="Nova whiteboard" width="360"></td>
+  </tr>
+</table>
 
 ## Getting Started
 
